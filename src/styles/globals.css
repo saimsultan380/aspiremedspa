@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+/*
+  Aspire MedSpa design tokens — Brand Standard v1.1 §5–6
+  Tailwind v4 @theme maps these to utilities: bg-clean-ivory, text-display, font-display, etc.
+*/
+
+@theme inline {
+  /* Colors */
+  --color-midnight-navy: #0d2440;
+  --color-aspire-sapphire: #2e5e99;
+  --color-sapphire-deep: #27507f;
+  --color-polished-gold: #bf9b30;
+  --color-gold-deep: #7e641c;
+  --color-clean-ivory: #f5f4f0;
+  --color-aspire-sand: #e8e1d6;
+  --color-navy-charcoal: #1e2a3a;
+  --color-cool-gray: #8d99ae;
+  --color-cool-gray-deep: #55606f;
+
+  /* Font families — next/font vars + first-paint fallbacks (§6) */
+  --font-display: var(--font-cormorant), "Cormorant Garamond", Georgia,
+    "Times New Roman", serif;
+  --font-body: var(--font-inter), Inter, system-ui, Helvetica, Arial, sans-serif;
+
+  /* Type scale §6.2 (desktop) */
+  --text-display: 60px;
+  --text-display--line-height: 1.1;
+  --text-section: 41px;
+  --text-section--line-height: 1.15;
+  --text-card-h: 26px;
+  --text-card-h--line-height: 1.2;
+  --text-lede: 18.5px;
+  --text-lede--line-height: 1.5;
+  --text-body: 17px;
+  --text-body--line-height: 1.65;
+  --text-eyebrow: 11px;
+  --text-eyebrow--line-height: 1.4;
+  --text-caption: 13px;
+  --text-caption--line-height: 1.5;
+
+  /* Control radius — buttons, tabs, cards */
+  --radius-control: 5px;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--color-clean-ivory);
+    color: var(--color-navy-charcoal);
+    font-family: var(--font-body);
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+  }
+
+  button:not(.rounded-full),
+  [role="tab"],
+  a.inline-flex,
+  input[type="email"],
+  input[type="text"],
+  input[type="submit"] {
+    border-radius: var(--radius-control);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
