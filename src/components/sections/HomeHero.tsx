@@ -3,7 +3,7 @@ import { HeroVideo } from "@/components/sections/HeroVideo";
 export function HomeHero() {
   return (
     <section
-      className="relative min-h-[70svh] w-full overflow-hidden bg-midnight-navy md:min-h-[100svh]"
+      className="relative min-h-[70svh] w-full overflow-hidden bg-clean-ivory md:min-h-[100svh]"
       aria-label="Aspire MedSpa hero"
     >
       <HeroVideo src="/hero-video.mp4" />

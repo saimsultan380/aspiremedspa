@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { cormorant, inter } from "@/lib/fonts";
 import { SiteHeader } from "@/components/sections/SiteHeader";
@@ -15,6 +15,12 @@ export const metadata: Metadata = {
     "Aspire MedSpa & Beauty Bar — refined medical aesthetics and beauty care.",
 };
 
+/** Avoid browser chrome / OS paint flashing brand navy before CSS */
+export const viewport: Viewport = {
+  themeColor: "#F5F4F0",
+  colorScheme: "light",
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -24,8 +30,12 @@ export default function RootLayout({
     <html
       lang="en"
       className={`${cormorant.variable} ${inter.variable} h-full antialiased`}
+      style={{ backgroundColor: "#F5F4F0" }}
     >
-      <body className="flex min-h-full flex-col font-body text-navy-charcoal antialiased">
+      <body
+        className="flex min-h-full flex-col bg-clean-ivory font-body text-navy-charcoal antialiased"
+        style={{ backgroundColor: "#F5F4F0" }}
+      >
         <SiteHeader />
         <div className="flex-1">{children}</div>
         <FinalCta />

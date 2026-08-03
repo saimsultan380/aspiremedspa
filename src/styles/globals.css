@@ -64,11 +64,14 @@
   html {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    /* Hex first-paint — not dependent on @theme vars resolving */
+    background-color: #f5f4f0;
+    color-scheme: light;
   }
 
   body {
-    background-color: var(--color-clean-ivory);
-    color: var(--color-navy-charcoal);
+    background-color: #f5f4f0;
+    color: #1e2a3a;
     font-family: var(--font-body);
     font-size: 16px;
     line-height: 1.65;
