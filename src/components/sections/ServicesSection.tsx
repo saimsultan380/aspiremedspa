@@ -39,11 +39,11 @@ export function ServicesSection() {
       aria-labelledby={`${baseId}-heading`}
     >
       <div className="mx-auto max-w-7xl px-5 sm:px-6 md:px-10 lg:px-14">
-        {/* Full-width equal tabs matching section width */}
+        {/* Mobile: wrap + center so the 5th tab sits mid-row; md+: full 5-col row */}
         <div
           role="tablist"
           aria-label="Service categories"
-          className="grid w-full grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-5 md:gap-3"
+          className="flex w-full flex-wrap justify-center gap-2 md:grid md:grid-cols-5 md:gap-3"
         >
           {serviceCategories.map((cat) => {
             const selected = cat.id === activeId;
@@ -63,7 +63,8 @@ export function ServicesSection() {
                   selectCategory(cat.id, isMobile);
                 }}
                 className={cn(
-                  "w-full rounded-[5px] border border-polished-gold px-2 py-3.5 text-center font-body text-[0.72rem] font-semibold uppercase tracking-[0.14em] transition-colors duration-300 ease-out sm:py-4 sm:text-[0.78rem] sm:tracking-[0.16em] md:text-[0.8rem] lg:py-[1.15rem] lg:text-[0.85rem]",
+                  "rounded-[5px] border border-polished-gold px-2 py-3.5 text-center font-body text-[0.72rem] font-semibold uppercase tracking-[0.14em] transition-colors duration-300 ease-out sm:py-4 sm:text-[0.78rem] sm:tracking-[0.16em] md:w-full md:text-[0.8rem] lg:py-[1.15rem] lg:text-[0.85rem]",
+                  "w-[calc(50%-0.25rem)] sm:w-[calc((100%-1rem)/3)]",
                   selected
                     ? "border-polished-gold bg-polished-gold text-midnight-navy"
                     : "bg-clean-ivory text-sapphire-deep hover:bg-aspire-sand/70 hover:text-midnight-navy",

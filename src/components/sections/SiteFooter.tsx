@@ -18,17 +18,15 @@ const legalLinks = [
 ] as const;
 
 /**
- * Structural frame (Brand §5.1–5.2): Midnight Navy footer.
- * Text: Clean Ivory / Cool Gray only. Gold = primary fill, not body text.
- * Nav-style links: Clean Ivory → Aspire Sapphire.
+ * Footer: main surface white; copyright bar keeps dark navy treatment.
  */
 export function SiteFooter() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="relative overflow-hidden border-t border-clean-ivory/10 bg-midnight-navy text-clean-ivory">
+    <footer className="relative overflow-hidden border-t border-navy-charcoal/8 bg-white text-navy-charcoal">
       <div
-        className="pointer-events-none absolute inset-x-0 top-1/2 z-0 -translate-y-1/2 select-none text-center font-display text-[min(22vw,11rem)] font-medium leading-none tracking-[0.2em] text-clean-ivory/[0.04]"
+        className="pointer-events-none absolute inset-x-0 top-1/2 z-0 -translate-y-1/2 select-none text-center font-display text-[min(22vw,11rem)] font-medium leading-none tracking-[0.2em] text-midnight-navy/[0.04]"
         aria-hidden
       >
         ASPIRE
@@ -37,14 +35,14 @@ export function SiteFooter() {
       <div className="relative z-10 mx-auto max-w-7xl px-5 pt-16 sm:px-6 md:px-10 md:pt-20 lg:px-14 lg:pt-24">
         <div className="grid gap-14 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-4">
-            <p className="font-body text-eyebrow font-semibold uppercase tracking-[0.18em] text-clean-ivory">
+            <p className="font-body text-eyebrow font-semibold uppercase tracking-[0.18em] text-sapphire-deep">
               Connect
             </p>
-            <ul className="mt-5 space-y-3.5 font-body text-body text-cool-gray">
+            <ul className="mt-5 space-y-3.5 font-body text-body text-cool-gray-deep">
               <li>
                 <a
                   href="tel:+18135550100"
-                  className="inline-flex items-start gap-2.5 text-clean-ivory transition-colors duration-300 hover:text-aspire-sapphire"
+                  className="inline-flex items-start gap-2.5 text-navy-charcoal transition-colors duration-300 hover:text-sapphire-deep"
                 >
                   <Phone
                     className="mt-0.5 h-4 w-4 shrink-0 text-polished-gold"
@@ -57,7 +55,7 @@ export function SiteFooter() {
               <li>
                 <a
                   href="mailto:hello@aspiremedspa.com"
-                  className="inline-flex items-start gap-2.5 text-clean-ivory transition-colors duration-300 hover:text-aspire-sapphire"
+                  className="inline-flex items-start gap-2.5 text-navy-charcoal transition-colors duration-300 hover:text-sapphire-deep"
                 >
                   <Mail
                     className="mt-0.5 h-4 w-4 shrink-0 text-polished-gold"
@@ -81,11 +79,11 @@ export function SiteFooter() {
               </li>
             </ul>
 
-            <div className="mt-10 border-t border-clean-ivory/12 pt-8">
-              <p className="font-display text-card-h font-medium text-clean-ivory">
+            <div className="mt-10 border-t border-navy-charcoal/10 pt-8">
+              <p className="font-display text-card-h font-medium text-navy-charcoal">
                 Stay close to Aspire
               </p>
-              <p className="mt-2 max-w-sm font-body text-[0.95rem] leading-relaxed text-cool-gray">
+              <p className="mt-2 max-w-sm font-body text-[0.95rem] leading-relaxed text-cool-gray-deep">
                 Occasional notes on skin health, seasonal care, and clinic
                 updates—never noise.
               </p>
@@ -104,7 +102,7 @@ export function SiteFooter() {
                   required
                   autoComplete="email"
                   placeholder="Email address"
-                  className="min-w-0 flex-1 rounded-[5px] border border-clean-ivory/20 bg-midnight-navy px-4 py-3 font-body text-[0.95rem] text-clean-ivory placeholder:text-cool-gray focus:border-aspire-sapphire focus:outline-none focus:ring-1 focus:ring-aspire-sapphire"
+                  className="min-w-0 flex-1 rounded-[5px] border border-navy-charcoal/15 bg-white px-4 py-3 font-body text-[0.95rem] text-navy-charcoal placeholder:text-cool-gray-deep/70 focus:border-sapphire-deep focus:outline-none focus:ring-1 focus:ring-sapphire-deep"
                 />
                 <button
                   type="submit"
@@ -121,14 +119,14 @@ export function SiteFooter() {
               href={routes.home}
               className="inline-block focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-polished-gold"
             >
-              <span className="block font-display text-[1.85rem] font-medium tracking-[0.08em] text-clean-ivory sm:text-[2rem]">
+              <span className="block font-display text-[1.85rem] font-medium tracking-[0.08em] text-navy-charcoal sm:text-[2rem]">
                 ASPIRE
               </span>
-              <span className="mt-1 block font-body text-[0.68rem] font-semibold uppercase tracking-[0.28em] text-cool-gray">
+              <span className="mt-1 block font-body text-[0.68rem] font-semibold uppercase tracking-[0.28em] text-sapphire-deep">
                 MedSpa &amp; Beauty Bar
               </span>
             </Link>
-            <p className="mx-auto mt-6 max-w-sm font-body text-body leading-relaxed text-cool-gray">
+            <p className="mx-auto mt-6 max-w-sm font-body text-body leading-relaxed text-cool-gray-deep">
               Physician-directed medical aesthetics in Tampa—guided by the La
               Maestra Method, with genuine clinical expertise for every shade of
               skin. Individual results vary.
@@ -136,26 +134,26 @@ export function SiteFooter() {
           </div>
 
           <div className="lg:col-span-4 lg:text-right">
-            <p className="font-body text-eyebrow font-semibold uppercase tracking-[0.18em] text-clean-ivory">
+            <p className="font-body text-eyebrow font-semibold uppercase tracking-[0.18em] text-sapphire-deep">
               Hours
             </p>
-            <dl className="mt-5 space-y-3 font-body text-body text-cool-gray">
+            <dl className="mt-5 space-y-3 font-body text-body text-cool-gray-deep">
               <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 lg:justify-end">
-                <dt className="text-clean-ivory">Mon – Fri</dt>
+                <dt className="text-navy-charcoal">Mon – Fri</dt>
                 <dd>9:00 AM – 6:00 PM</dd>
               </div>
               <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 lg:justify-end">
-                <dt className="text-clean-ivory">Saturday</dt>
+                <dt className="text-navy-charcoal">Saturday</dt>
                 <dd>10:00 AM – 4:00 PM</dd>
               </div>
               <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 lg:justify-end">
-                <dt className="text-clean-ivory">Sunday</dt>
+                <dt className="text-navy-charcoal">Sunday</dt>
                 <dd>Closed</dd>
               </div>
             </dl>
 
-            <div className="mt-10 border-t border-clean-ivory/12 pt-8">
-              <p className="font-body text-eyebrow font-semibold uppercase tracking-[0.18em] text-clean-ivory">
+            <div className="mt-10 border-t border-navy-charcoal/10 pt-8">
+              <p className="font-body text-eyebrow font-semibold uppercase tracking-[0.18em] text-sapphire-deep">
                 Follow
               </p>
               <div className="mt-4 flex gap-3 lg:justify-end">
@@ -180,14 +178,14 @@ export function SiteFooter() {
         </div>
 
         <nav
-          className="mt-14 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 border-t border-clean-ivory/12 pt-8 sm:mt-16 sm:gap-x-8"
+          className="mt-14 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 border-t border-navy-charcoal/10 pt-8 sm:mt-16 sm:gap-x-8"
           aria-label="Footer"
         >
           {quickLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              className="font-body text-[0.72rem] font-semibold uppercase tracking-[0.16em] text-clean-ivory transition-colors duration-300 hover:text-aspire-sapphire"
+              className="font-body text-[0.72rem] font-semibold uppercase tracking-[0.16em] text-navy-charcoal transition-colors duration-300 hover:text-sapphire-deep"
             >
               {link.label}
             </Link>
@@ -195,7 +193,8 @@ export function SiteFooter() {
         </nav>
       </div>
 
-      <div className="relative z-10 mt-8 border-t border-clean-ivory/10 bg-black/25">
+      {/* Copyright bar — dark treatment unchanged */}
+      <div className="relative z-10 mt-8 border-t border-clean-ivory/10 bg-midnight-navy">
         <div className="mx-auto flex max-w-7xl flex-col gap-5 px-5 py-6 sm:px-6 md:flex-row md:flex-wrap md:items-center md:justify-between md:gap-4 md:px-10 lg:px-14">
           <div className="flex flex-col gap-2 font-body text-[0.78rem] text-cool-gray sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-3">
             <span className="text-clean-ivory">
@@ -227,7 +226,7 @@ export function SiteFooter() {
           <p className="font-body text-[0.78rem] text-cool-gray md:text-right">
             Site Designed &amp; Maintained By:{" "}
             <a
-              href="https://7gen.com"
+              href="https://7gen-marketing.com/"
               target="_blank"
               rel="noopener noreferrer"
               className="font-semibold text-clean-ivory transition-colors duration-300 hover:text-aspire-sapphire"
