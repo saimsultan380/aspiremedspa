@@ -9,7 +9,7 @@ import { routes } from "@/lib/routes";
 export function IntroSpace() {
   return (
     <section
-      className="bg-white py-14 md:py-24 lg:py-32"
+      className="bg-clean-ivory py-14 md:py-24 lg:py-32"
       aria-labelledby="intro-space-heading"
     >
       <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 sm:px-6 md:gap-14 md:px-10 lg:grid-cols-2 lg:gap-16 lg:px-14 xl:gap-20">
@@ -87,7 +87,7 @@ export function IntroSpace() {
 
           <Link
             href={routes.contact}
-            className="mt-7 inline-flex items-center justify-center rounded-[5px] border border-polished-gold px-7 py-3 font-body text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-navy-charcoal transition-colors duration-300 ease-out hover:bg-polished-gold hover:text-midnight-navy sm:mt-9 sm:px-8 sm:py-3.5 sm:text-[0.7rem]"
+            className="mt-7 inline-flex items-center justify-center rounded-[5px] bg-polished-gold px-7 py-3 font-body text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-midnight-navy transition-colors duration-300 ease-out hover:bg-gold-deep sm:mt-9 sm:px-8 sm:py-3.5 sm:text-[0.7rem]"
           >
             Book Now
           </Link>

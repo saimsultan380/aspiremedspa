@@ -4,6 +4,7 @@ import { ServicesSection } from "@/components/sections/ServicesSection";
 import { CareApproach } from "@/components/sections/CareApproach";
 import { MeetProviders } from "@/components/sections/MeetProviders";
 import { GoogleReviews } from "@/components/sections/GoogleReviews";
+import { FeaturedSpecialties } from "@/components/sections/FeaturedSpecialties";
 
 export default function HomePage() {
   return (
@@ -14,6 +15,7 @@ export default function HomePage() {
       <CareApproach />
       <MeetProviders />
       <GoogleReviews />
+      <FeaturedSpecialties />
     </main>
   );
 }

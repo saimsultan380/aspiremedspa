@@ -35,7 +35,7 @@ export function ServicesSection() {
 
   return (
     <section
-      className="bg-white py-14 md:py-24 lg:py-28"
+      className="bg-clean-ivory py-14 md:py-24 lg:py-28"
       aria-labelledby={`${baseId}-heading`}
     >
       <div className="mx-auto max-w-7xl px-5 sm:px-6 md:px-10 lg:px-14">
@@ -65,8 +65,8 @@ export function ServicesSection() {
                 className={cn(
                   "w-full rounded-[5px] border border-polished-gold px-2 py-3.5 text-center font-body text-[0.72rem] font-semibold uppercase tracking-[0.14em] transition-colors duration-300 ease-out sm:py-4 sm:text-[0.78rem] sm:tracking-[0.16em] md:text-[0.8rem] lg:py-[1.15rem] lg:text-[0.85rem]",
                   selected
-                    ? "border-polished-gold bg-polished-gold text-clean-ivory"
-                    : "bg-white text-navy-charcoal hover:bg-aspire-sand/50",
+                    ? "border-polished-gold bg-polished-gold text-midnight-navy"
+                    : "bg-clean-ivory text-sapphire-deep hover:bg-aspire-sand/70 hover:text-midnight-navy",
                 )}
               >
                 {cat.label}
@@ -87,7 +87,7 @@ export function ServicesSection() {
             <div className="min-w-0">
               <h2
                 id={`${baseId}-heading`}
-                className="font-display text-[2rem] font-medium leading-[1.12] text-navy-charcoal sm:text-[2.35rem] md:text-section md:text-[clamp(2.4rem,3.6vw,2.85rem)]"
+                className="font-display text-[2rem] font-medium leading-[1.12] text-sapphire-deep sm:text-[2.35rem] md:text-section md:text-[clamp(2.4rem,3.6vw,2.85rem)]"
               >
                 {active.title}
               </h2>
@@ -97,11 +97,11 @@ export function ServicesSection() {
                   <li key={service.slug}>
                     <Link
                       href={routes.service(service.slug)}
-                      className="flex items-center justify-between gap-4 border-b border-navy-charcoal/12 py-4 font-display text-[1.15rem] leading-snug tracking-wide text-navy-charcoal transition-colors duration-300 ease-out hover:text-sapphire-deep sm:py-5 sm:text-[1.3rem] md:text-[1.4rem]"
+                      className="group flex items-center justify-between gap-4 border-b border-navy-charcoal/12 py-4 font-display text-[1.15rem] leading-snug tracking-wide text-navy-charcoal transition-colors duration-300 ease-out hover:text-sapphire-deep sm:py-5 sm:text-[1.3rem] md:text-[1.4rem]"
                     >
                       <span>{service.name}</span>
                       <span
-                        className="shrink-0 font-body text-base text-polished-gold sm:text-lg"
+                        className="shrink-0 font-body text-base text-navy-charcoal/45 transition-colors duration-300 group-hover:text-sapphire-deep sm:text-lg"
                         aria-hidden
                       >
                         →
@@ -113,7 +113,7 @@ export function ServicesSection() {
 
               <Link
                 href={routes.contact}
-                className="mt-9 inline-flex items-center justify-center rounded-[5px] border border-polished-gold px-8 py-3.5 font-body text-[0.75rem] font-semibold uppercase tracking-[0.18em] text-navy-charcoal transition-colors duration-300 ease-out hover:bg-polished-gold hover:text-midnight-navy sm:mt-10 sm:text-[0.8rem]"
+                className="mt-9 inline-flex items-center justify-center rounded-[5px] bg-polished-gold px-8 py-3.5 font-body text-[0.75rem] font-semibold uppercase tracking-[0.18em] text-midnight-navy transition-colors duration-300 ease-out hover:bg-gold-deep sm:mt-10 sm:text-[0.8rem]"
               >
                 Book Now
               </Link>

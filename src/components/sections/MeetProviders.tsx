@@ -22,7 +22,7 @@ function ProviderCard({
     <Link
       href={href}
       className={cn(
-        "group relative isolate block h-[16.5rem] w-full overflow-hidden rounded-[5px] bg-midnight-navy outline-none transition-[transform,box-shadow] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] sm:h-[18rem] lg:h-[19.5rem]",
+        "group relative isolate block h-[16.5rem] w-full max-w-full overflow-hidden rounded-[5px] bg-midnight-navy outline-none transition-[transform,box-shadow] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] sm:h-[18rem] lg:h-[19.5rem]",
         "focus-visible:ring-2 focus-visible:ring-polished-gold focus-visible:ring-offset-2 focus-visible:ring-offset-clean-ivory",
         "hover:-translate-y-1",
       )}
@@ -67,7 +67,7 @@ function ProviderCard({
           )}
         </div>
         <span
-          className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-[5px] border border-clean-ivory/35 text-clean-ivory transition-colors duration-300 group-hover:border-polished-gold group-hover:bg-polished-gold group-hover:text-midnight-navy"
+          className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-[5px] border border-clean-ivory/35 text-clean-ivory transition-colors duration-300 group-hover:border-aspire-sapphire group-hover:bg-aspire-sapphire group-hover:text-clean-ivory"
           aria-hidden
         >
           <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={1.5} />
@@ -102,10 +102,10 @@ export function MeetProviders() {
 
   return (
     <section
-      className="relative overflow-hidden bg-white py-16 md:py-24 lg:py-28"
+      className="relative overflow-hidden bg-clean-ivory py-16 md:py-24 lg:py-28"
       aria-labelledby={`${baseId}-heading`}
     >
-      {/* Soft brand atmosphere — not flat white like the reference */}
+      {/* Soft brand atmosphere */}
       <div
         className="pointer-events-none absolute -right-24 top-0 h-72 w-72 rounded-full bg-aspire-sapphire/10 blur-3xl"
         aria-hidden
@@ -125,7 +125,7 @@ export function MeetProviders() {
             className="mt-3 font-display text-[2.1rem] font-medium leading-[1.1] text-navy-charcoal sm:text-[2.5rem] md:text-[clamp(2.6rem,3.8vw,3.15rem)]"
           >
             Meet your{" "}
-            <em className="font-medium not-italic text-aspire-sapphire md:italic">
+            <em className="font-medium italic text-aspire-sapphire">
               Providers
             </em>
           </h2>
@@ -159,10 +159,10 @@ export function MeetProviders() {
                   selectTab(group.id, isMobile);
                 }}
                 className={cn(
-                  "w-full rounded-[5px] border border-polished-gold px-3 py-3.5 text-center font-body text-[0.7rem] font-semibold uppercase tracking-[0.14em] transition-colors duration-300 ease-out sm:text-[0.72rem] md:py-4 md:text-[0.78rem] md:tracking-[0.16em]",
+                  "w-full rounded-[5px] border px-3 py-3.5 text-center font-body text-[0.7rem] font-semibold uppercase tracking-[0.14em] transition-colors duration-300 ease-out sm:text-[0.72rem] md:py-4 md:text-[0.78rem] md:tracking-[0.16em]",
                   selected
-                    ? "bg-midnight-navy text-clean-ivory border-midnight-navy"
-                    : "bg-white text-navy-charcoal hover:bg-aspire-sand/60",
+                    ? "border-aspire-sapphire bg-aspire-sapphire text-clean-ivory"
+                    : "border-polished-gold bg-clean-ivory text-sapphire-deep hover:border-sapphire-deep hover:text-midnight-navy",
                 )}
               >
                 {group.label}
@@ -188,10 +188,10 @@ export function MeetProviders() {
             </p>
           </div>
 
-          {/* Compact grid: up to 3 across on large screens */}
+          {/* Equal card size everywhere: always a 3-slot grid on md+ */}
           <div
             key={active.id}
-            className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-3.5 lg:grid-cols-3 lg:gap-4"
+            className="grid grid-cols-1 gap-3 md:grid-cols-3 md:gap-4"
           >
             {active.providers.map((provider) => (
               <ProviderCard key={provider.id} provider={provider} />

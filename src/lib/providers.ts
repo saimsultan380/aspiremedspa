@@ -16,40 +16,40 @@ export type ProviderGroup = {
 };
 
 /**
- * Provider tab groups for the homepage.
- * Real named Aspire providers only for known people;
- * additional beauty-bar roles use generic titles until staff photos are provided.
- * Dr. De Souza is never bookable.
+ * Provider tab groups — Brand §9.
+ * Layout: 3 cards · 2 cards · 2 cards.
+ * Cards share fixed column size (3-col grid); never stretch full-width.
+ * Dr. De Souza never bookable. Daniela full equal-weight LME page.
  */
 export const providerGroups: ProviderGroup[] = [
   {
     id: "aesthetic-injectors",
     label: "Aesthetic Injectors",
     description:
-      "Advanced injectables with an eye for proportion, balance, and natural refinement.",
+      "Advanced injectables with an eye for proportion, balance, and natural refinement—trained to the La Maestra Method.",
     providers: [
       {
         id: "rosaly-torres",
-        name: "Rosaly Torres",
-        role: "Lead Injector · La Maestra Method",
+        name: "Rosaly Torres, MSN, ARNP-C",
+        role: "Co-Owner · Master Injector · Clinical Director",
         slug: "rosaly-torres",
         image: "/images/providers/provider-1.jpg",
         bookable: true,
       },
       {
-        id: "daniela-trujillo",
-        name: "Daniela Trujillo",
-        role: "Aesthetic Injector · Full Provider",
-        slug: "daniela-trujillo",
-        image: "/images/providers/provider-2.jpg",
-        bookable: true,
-      },
-      {
         id: "injector-associate",
-        name: "Maya Chen",
+        name: "Injectable Specialist",
         role: "Aesthetic Injector · Associate",
         slug: null,
         image: "/images/providers/provider-6.jpg",
+        bookable: true,
+      },
+      {
+        id: "injector-clinical",
+        name: "Clinical Injector",
+        role: "Aesthetic Injector · Contouring",
+        slug: null,
+        image: "/images/providers/provider-4.jpg",
         bookable: true,
       },
     ],
@@ -58,20 +58,20 @@ export const providerGroups: ProviderGroup[] = [
     id: "medical-leadership",
     label: "Medical Leadership",
     description:
-      "Credentialing and clinical oversight that protects every patient pathway.",
+      "Dermatology credentialing and clinical oversight that protect every patient pathway—editorial and supervisory presence only.",
     providers: [
       {
         id: "dr-de-souza",
         name: "Dr. Brianna De Souza",
-        role: "Medical Director · Credentialing",
+        role: "Medical Director · Board-Certified Dermatologist",
         slug: "dr-de-souza",
         image: "/images/providers/provider-2.jpg",
         bookable: false,
       },
       {
-        id: "clinical-advisor",
-        name: "Dr. Camille Hart",
-        role: "Clinical Advisor · Patient Safety",
+        id: "michael-stephens",
+        name: "Michael Stephens",
+        role: "Co-Owner · Chief Executive Officer",
         slug: null,
         image: "/images/providers/provider-5.jpg",
         bookable: false,
@@ -82,30 +82,22 @@ export const providerGroups: ProviderGroup[] = [
     id: "medical-aestheticians",
     label: "Medical Aestheticians",
     description:
-      "Skin-first treatments and beauty bar care executed with clinical discipline.",
+      "Skin-first, non-shaming care—the first embodiment of the La Maestra Method in practice.",
     providers: [
       {
-        id: "aesthetician-lead",
-        name: "Elena Marquez",
-        role: "Lead Medical Aesthetician",
-        slug: null,
+        id: "daniela-trujillo",
+        name: "Daniela Trujillo, LME",
+        role: "Licensed Medical Esthetician · La Maestra Method",
+        slug: "daniela-trujillo",
         image: "/images/providers/provider-3.jpg",
-        bookable: false,
+        bookable: true,
       },
       {
-        id: "aesthetician-clinical",
-        name: "Amina Okoro",
-        role: "Clinical Aesthetician",
+        id: "aesthetician-associate",
+        name: "Beauty Bar Team",
+        role: "Medical Aesthetician · Skin Programs",
         slug: null,
         image: "/images/providers/provider-4.jpg",
-        bookable: false,
-      },
-      {
-        id: "aesthetician-bridal",
-        name: "Sofia Patel",
-        role: "Bridal & Skin Specialist",
-        slug: null,
-        image: "/images/providers/provider-6.jpg",
         bookable: false,
       },
     ],

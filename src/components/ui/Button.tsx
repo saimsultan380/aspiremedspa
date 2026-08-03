@@ -10,20 +10,21 @@ type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
 /**
  * Brand button tokens only — layout/usage defined per page design later.
  *
- * Field rules (Standard §5):
- * - Navy field → polished-gold fill + midnight-navy label
- * - Sapphire field → white fill + midnight-navy label (never gold on sapphire)
- * - Light fields → gold fill + midnight-navy label for primary conversion
+ * Field rules (Standard §5 / §5.5):
+ * - primary-gold: light or navy fields — Polished Gold → Gold Deep, Midnight Navy label
+ * - primary-navy: secondary — Aspire Sapphire → Sapphire Deep (not structural midnight)
+ * - sapphire-invert: sapphire field only — white → Clean Ivory fill, Midnight Navy label
+ * - ghost: light-field text link — Sapphire Deep → Midnight Navy
  */
 const variants: Record<ButtonVariant, string> = {
   "primary-gold":
-    "bg-polished-gold text-midnight-navy hover:bg-polished-gold/90",
+    "bg-polished-gold text-midnight-navy hover:bg-gold-deep",
   "primary-navy":
-    "bg-midnight-navy text-clean-ivory hover:bg-midnight-navy/90",
+    "bg-aspire-sapphire text-clean-ivory hover:bg-sapphire-deep",
   "sapphire-invert":
-    "bg-clean-ivory text-midnight-navy hover:bg-clean-ivory/90",
+    "bg-white text-midnight-navy hover:bg-clean-ivory",
   ghost:
-    "bg-transparent text-sapphire-deep underline-offset-4 hover:underline",
+    "bg-transparent text-sapphire-deep hover:text-midnight-navy",
 };
 
 export function Button({

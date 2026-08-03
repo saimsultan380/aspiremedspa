@@ -15,30 +15,22 @@ export function FinalCta() {
       <div
         className="absolute inset-0 -z-20 bg-black bg-cover bg-center bg-no-repeat md:bg-fixed"
         style={{
-          backgroundImage: "url('/images/care-approach-bg.jpg')",
+          backgroundImage: "url('/images/cta-bg.jpg')",
         }}
         aria-hidden
       />
-      {/* Pure black overlay — no blue/navy cast */}
-      <div className="absolute inset-0 -z-10 bg-black/75" aria-hidden />
+      {/* Lighter black overlay — more photo visible */}
+      <div className="absolute inset-0 -z-10 bg-black/40" aria-hidden />
       <div
-        className="absolute inset-0 -z-10 bg-gradient-to-b from-black/70 via-black/72 to-black/85"
-        aria-hidden
-      />
-      <div
-        className="absolute inset-0 -z-10 bg-gradient-to-t from-black/60 via-transparent to-black/45"
+        className="absolute inset-0 -z-10 bg-gradient-to-b from-black/35 via-black/30 to-black/45"
         aria-hidden
       />
 
       <div className="relative mx-auto flex min-h-[18rem] max-w-7xl flex-col items-center justify-center px-5 py-16 text-center sm:min-h-[20rem] sm:px-6 sm:py-20 md:min-h-[22rem] md:px-10 md:py-24 lg:px-14">
         <Reveal className="w-full max-w-2xl">
-          <div className="mb-5 flex items-center justify-center gap-3">
-            <span className="h-px w-8 bg-polished-gold/80" aria-hidden />
-            <p className="font-body text-eyebrow font-semibold uppercase tracking-[0.2em] text-polished-gold">
-              Begin with a conversation
-            </p>
-            <span className="h-px w-8 bg-polished-gold/80" aria-hidden />
-          </div>
+          <p className="mb-5 font-body text-eyebrow font-semibold uppercase tracking-[0.2em] text-polished-gold">
+            Begin with a conversation
+          </p>
 
           <h2
             id="final-cta-heading"
@@ -59,7 +51,7 @@ export function FinalCta() {
           <div className="mt-9 flex flex-col items-stretch justify-center gap-3 sm:mt-10 sm:flex-row sm:items-center sm:gap-4">
             <Link
               href={routes.contact}
-              className="inline-flex items-center justify-center rounded-[5px] bg-polished-gold px-8 py-3.5 font-body text-[0.75rem] font-semibold uppercase tracking-[0.16em] text-midnight-navy transition-colors duration-300 ease-out hover:bg-polished-gold/90"
+              className="inline-flex items-center justify-center rounded-[5px] bg-polished-gold px-8 py-3.5 font-body text-[0.75rem] font-semibold uppercase tracking-[0.16em] text-midnight-navy transition-colors duration-300 ease-out hover:bg-gold-deep"
             >
               Book a Visit
             </Link>
