@@ -39,3 +39,4 @@ public/
 **Environment ready. No page designs or marketing content yet.**  
 Routes use a temporary `PageShell` placeholder until you supply designs and copy.
 # aspiremedspa
+# aspiremedspa
